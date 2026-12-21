@@ -1,0 +1,29 @@
+{% extends "base.html" %}
+
+{% block title %}Terms and Conditions — Spendly{% endblock %}
+
+{% block content %}
+<article class="legal-page">
+    <a href="{{ url_for('landing') }}">&larr; Back to Home</a>
+    <h1>Terms and Conditions</h1>
+    <p>These draft terms describe how you may use the current preview of Spendly, a personal expense tracker.</p>
+
+    <h2>What you can try</h2>
+    <p>You can explore the sample spending breakdown and view the registration and sign-in forms.
+        You cannot yet create an account, sign in, record expenses or generate personal reports.</p>
+
+    <h2>Using the preview responsibly</h2>
+    <p>Use fictional details when trying the forms. Avoid real passwords, bank details and other
+        people’s personal information. Please do not disrupt the service or try to access data
+        without permission.</p>
+
+    <h2>Sample figures and financial decisions</h2>
+    <p>The amounts and categories on the home page are examples. They do not reflect your finances.
+        Spendly offers no financial advice. Check your own records before making spending decisions.</p>
+
+    <h2>Changes to Spendly</h2>
+    <p>Features may change or become unavailable during development. Keep your own expense records
+        and review these terms when new features become available.</p>
+    <p>Read the <a href="{{ url_for('privacy') }}">Privacy Policy</a> for details about form submissions and page visits.</p>
+</article>
+{% endblock %}

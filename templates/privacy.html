@@ -1,0 +1,34 @@
+{% extends "base.html" %}
+
+{% block title %}Privacy Policy — Spendly{% endblock %}
+
+{% block content %}
+<article class="legal-page">
+    <a href="{{ url_for('landing') }}">&larr; Back to Home</a>
+    <h1>Privacy Policy</h1>
+    <p>This draft explains what happens to your information when you visit the current Spendly preview.</p>
+
+    <h2>Registration and sign-in forms</h2>
+    <p>Registration asks for your name, email address and password. Sign-in asks for your email
+        address and password. Submitting either form sends those fields to the server, even though
+        the server rejects the submission. Use fictional details and a made-up password.</p>
+
+    <h2>Accounts and expense records</h2>
+    <p>The current app does not save form entries to a database, create accounts or start signed-in
+        sessions. Expense entry, editing and deletion are unavailable. The home page shows sample data.</p>
+
+    <h2>Page visits and server logs</h2>
+    <p>The web server may log technical details such as your IP address, the requested page, the time
+        and the response status to help diagnose errors. The hosting setup determines which logs are
+        kept and for how long. Spendly does not specify a retention period for these logs.</p>
+
+    <h2>Fonts and browser storage</h2>
+    <p>Spendly uses Google Fonts to display its typefaces. Your browser may contact Google directly
+        to download styles and font files. Those requests can reveal your IP address and browser
+        information to Google.</p>
+    <p>The current app does not set account cookies, use browser storage for expenses or include
+        analytics scripts. Your browser may independently save form entries through autofill.
+        You can review or remove those entries in your browser settings.</p>
+    <p>See the <a href="{{ url_for('terms') }}">Terms and Conditions</a> for guidance on using the preview.</p>
+</article>
+{% endblock %}
